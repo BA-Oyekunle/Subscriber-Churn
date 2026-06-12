@@ -35,4 +35,3 @@ subscriber-churn/
 ---
 
 
-## License
